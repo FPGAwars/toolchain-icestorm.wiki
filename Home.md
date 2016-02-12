@@ -22,9 +22,29 @@ $ bash build-toolchain.sh .
 
 It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
 
-When it is finished, the file xxxxxx.tar.gz will be created
+When it is finished, the **toolchain-icestorm-x86_64-X.tar.gz** fill will be created, were X is the package version
 
 # Installing the Icestorm package
+
+You can install the latest icestorm package using apio. Follow these steps:
+
+* Install apio:
+```
+$ sudo pip install apio
+```
+* Install the icestorm tools with:
+
+```
+* apio install
+Install tool-scons
+Download scons-2.4.1.tar.gz
+Downloading  [####################################]  100%             
+Unpacking  [####################################]  100%
+Install toolchain-icestorm
+Download toolchain-icestorm-x86_64-4.tar.gz
+Downloading  [####################################]  100%             
+Unpacking  [####################################]  100%
+```
 
 # Authors
 * Jesús Arroyo
