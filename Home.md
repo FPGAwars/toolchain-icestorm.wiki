@@ -26,7 +26,7 @@ When it is finished, the **toolchain-icestorm-x86_64-X.tar.gz** fill will be cre
 
 # Installing the Icestorm package
 
-You can install the latest icestorm package using apio. Follow these steps:
+You can install the** latest icestorm package** using [Apio](https://github.com/bqlabs/apio). Follow these steps:
 
 * Install apio:
 ```
