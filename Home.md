@@ -9,7 +9,9 @@ Follow this steps for building a **new release** of the **Icestorm tools**:
 
 * Clone the **Toolchain-icestorm** repo:
 
-    $ git clone https://github.com/bqlabs/toolchain-icestorm.git
+```
+$ git clone https://github.com/bqlabs/toolchain-icestorm.git
+```
 
 
 # Installing the Icestorm package
