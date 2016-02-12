@@ -35,7 +35,7 @@ $ sudo pip install apio
 * Install the icestorm tools with:
 
 ```
-* apio install
+$ apio install
 Install tool-scons
 Download scons-2.4.1.tar.gz
 Downloading  [####################################]  100%             
