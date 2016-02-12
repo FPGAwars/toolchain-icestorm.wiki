@@ -7,12 +7,22 @@ compiled statically and packaged for [Platformio](http://platformio.org/) and [A
 
 Follow this steps for building a **new release** of the **Icestorm tools**: 
 
-* Clone the **Toolchain-icestorm** repo:
+* Clone the **Toolchain-icestorm** repo and enter into the directory:
 
 ```
 $ git clone https://github.com/bqlabs/toolchain-icestorm.git
+$ cd toolchain-icestorm/
 ```
 
+* Execute the **build-toolchain.sh** script:
+
+```
+$ bash build-toolchain.sh .
+```
+
+It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
+
+When it is finished, the file xxxxxx.tar.gz will be created
 
 # Installing the Icestorm package
 
