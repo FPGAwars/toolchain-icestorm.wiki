@@ -1,6 +1,6 @@
 # Introduction
 
-Binaries for the **Icestorm** tools (yosys, arachne and icetools). They have been
+Binaries for the **Icestorm** tools (*yosys*, *arachne* and *icetools*). They have been
 compiled statically and packaged for [Platformio](http://platformio.org/) and [Apio](https://github.com/bqlabs/apio)
 
 # Building a new release
