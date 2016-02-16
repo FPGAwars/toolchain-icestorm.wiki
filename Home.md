@@ -26,6 +26,13 @@ When it is finished, the **toolchain-icestorm-x86_64-X.tar.gz** fill will be cre
 
 # Upload a new release with travis
 
+Increment version number X in build script
+
+```
+$ git commit -a -m 'Version updated'
+$ git push upstream master
+```
+
 ```
 $ git tag 0.X
 $ git push upstream 0.X
