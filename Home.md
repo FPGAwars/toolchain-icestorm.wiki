@@ -20,16 +20,16 @@ $ cd toolchain-icestorm/
 $ bash build-toolchain.sh
 ```
 
+It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
+
+When it is finished, the **toolchain-icestorm-x86_64-X.tar.gz** fill will be created, were X is the package version
+
 # Upload a new release with travis
 
 ```
 $ git tag 0.X
 $ git push origin 0.X
 ```
-
-It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
-
-When it is finished, the **toolchain-icestorm-x86_64-X.tar.gz** fill will be created, were X is the package version
 
 # Installing the Icestorm package
 
