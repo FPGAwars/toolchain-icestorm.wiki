@@ -28,7 +28,7 @@ When it is finished, the **toolchain-icestorm-x86_64-X.tar.gz** fill will be cre
 
 ```
 $ git tag 0.X
-$ git push origin 0.X
+$ git push upstream 0.X
 ```
 
 # Installing the Icestorm package
