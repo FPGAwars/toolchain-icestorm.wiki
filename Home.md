@@ -17,7 +17,14 @@ $ cd toolchain-icestorm/
 * Execute the **build-toolchain.sh** script:
 
 ```
-$ bash build-toolchain.sh .
+$ bash build-toolchain.sh
+```
+
+# Upload a new release with travis
+
+```
+$ git tag 0.X
+$ git push origin 0.X
 ```
 
 It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
@@ -30,7 +37,7 @@ You can install the **latest icestorm package** using [Apio](https://github.com/
 
 * **Install apio**:
 ```
-$ sudo pip install apio
+$ pip install apio
 ```
 * **Install the icestorm tools with**:
 
