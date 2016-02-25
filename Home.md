@@ -64,6 +64,8 @@ Unpacking  [####################################]  100%
 * Jesús Arroyo
 * Juan González (Obijuan)  
 
+# Credits
+* **Cristóbal Bueno**: Thanks for all the bug reported!
 
 # License
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
