@@ -72,7 +72,7 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-1.png)
 
-* Uncompress the zip file
+* **Uncompress the zip file**
 
 * Move the bin\iceprog.exe exectuable file to the Desktop
 
