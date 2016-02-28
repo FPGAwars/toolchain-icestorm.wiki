@@ -89,7 +89,9 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 * **Make sure you have installed the correct drivers**. [Follow these instructions](https://github.com/bqlabs/libftdi-cross-builder/wiki#driver-installation)
 
-* Open the cmd command terminal interface
+* **Open the cmd command terminal interface**
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-6.png)
 
 * Drag the icprog into the terminal and insert an space
 
