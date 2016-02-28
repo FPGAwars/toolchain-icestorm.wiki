@@ -97,9 +97,9 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-7.png)
 
-* **Drag the bitstream t1.bin to the terminal and press Enter**.  Iceprog should be execute with the t1.bin as an argument. The bitstream should be uploaded into the icestick board:
+* **Drag the bitstream t1.bin to the terminal and press Enter**.  Iceprog should be execute with the t1.bin as an argument. The bitstream should be uploaded into the **icestick board**:
 
-[Image]
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-8.png)
 
 If all the icestick leds are turn on... Congrats! You have uploaded your first bitstream from Windows!
 
