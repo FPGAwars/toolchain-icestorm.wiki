@@ -103,6 +103,8 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 If all the icestick leds are turn on... Congrats! You have uploaded your first bitstream from Windows!
 
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-10.jpg)
+
 * **Download the other two examples: t2.bin and t3.bin**
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-9.png)
