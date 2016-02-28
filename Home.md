@@ -79,7 +79,9 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 * **Move the bin\iceprog.exe exectuable file to the Desktop**
 
-* Move the examples\icestick\*.bin bitstreams files to the Desktop
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-4.png)
+
+* **Move the examples\icestick\*.bin bitstreams files to the Desktop**
 
 * Plug the icestick board into the computer usb
 
