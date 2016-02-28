@@ -83,9 +83,11 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 * **Move the examples\icestick\*.bin bitstreams files to the Desktop**
 
-* Plug the icestick board into the computer usb
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-5.png)
 
-* Make sure you have installed the correct drivers. Follow these instructions
+* **Plug the icestick board into the computer usb**
+
+* **Make sure you have installed the correct drivers**. Follow these instructions
 
 * Open the cmd command terminal interface
 
