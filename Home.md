@@ -72,7 +72,9 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-1.png)
 
-* **Uncompress the zip file**
+* **Uncompress the toolchain-icestorm-iceprog-windows_i386-7.zip file**
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-2.png)
 
 * Move the bin\iceprog.exe exectuable file to the Desktop
 
