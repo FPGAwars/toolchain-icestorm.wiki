@@ -87,7 +87,7 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 * **Plug the icestick board into the computer usb**
 
-* **Make sure you have installed the correct drivers**. Follow these instructions
+* **Make sure you have installed the correct drivers**. [Follow these instructions](https://github.com/bqlabs/libftdi-cross-builder/wiki#driver-installation)
 
 * Open the cmd command terminal interface
 
