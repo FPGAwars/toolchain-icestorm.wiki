@@ -60,6 +60,17 @@ Downloading  [####################################]  100%
 Unpacking  [####################################]  100%
 ```
 
+# Testing in windows
+
+**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into apio, the installation and tests will be done in a different manner
+
+But in the meanwhile, the instructions for testing the different packages are the following:
+
+## Testing iceprog
+TODO
+
+
+
 # Authors
 * Jesús Arroyo
 * Juan González (Obijuan)  
