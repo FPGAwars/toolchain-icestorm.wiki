@@ -68,7 +68,7 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 ## Testing iceprog
 
-* Download the [toolchain-icestorm-iceprog-windows_i386-7.zip](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-windows_i386-7.zip) package with  **iceprog for windows**. It has been cross-compiled from Linux to windows. It is 32-bits version, so that it should work on both 32 and 64 windows versions
+* **Download** the [toolchain-icestorm-iceprog-windows_i386-7.zip](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-windows_i386-7.zip) package with  **iceprog for windows**. It has been cross-compiled from Linux to windows. It is 32-bits version, so that it should work on both 32 and 64 windows versions
 
 * Uncompress the zip file
 
