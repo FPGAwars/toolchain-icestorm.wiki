@@ -67,7 +67,32 @@ Unpacking  [####################################]  100%
 But in the meanwhile, the instructions for testing the different packages are the following:
 
 ## Testing iceprog
-TODO
+
+* Download the [toolchain-icestorm-iceprog-windows_i386-7.zip](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-windows_i386-7.zip) package with  **iceprog for windows**. It has been cross-compiled from Linux to windows. It is 32-bits version, so that it should work on both 32 and 64 windows versions
+
+* Uncompress the zip file
+
+* Move the bin\iceprog.exe exectuable file to the Desktop
+
+* Move the examples\icestick\*.bin bitstreams files to the Desktop
+
+* Plug the icestick board into the computer usb
+
+* Make sure you have installed the windows drivers. Follow these instructions
+
+* Open the cmd command terminal interface
+
+* Drag the icprog into the terminal and insert an space
+
+* Drag the bitstream t1.bin to the terminal and press Enter.  Iceprog should be execute with the t1.bin as an argument. The bitstream should be uploaded into the icestick board:
+
+[Image]
+
+If all the icestick leds are turn on... Congrats! You have uploaded your first bitstream from Windows!
+
+* Download the other two examples: t2.bin and t3.bin
+
+
 
 
 
