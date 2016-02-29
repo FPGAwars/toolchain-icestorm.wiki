@@ -159,7 +159,7 @@ $ sudo kextunload -b com.apple.driver.AppleUSBFTDI
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-5.png)
 
-*** Press Enter in the terminal. The bitstream will be upload into the FPGA**
+* **Press Enter in the terminal. The bitstream will be upload into the FPGA**
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-6.png)
 
