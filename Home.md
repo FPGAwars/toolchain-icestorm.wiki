@@ -109,12 +109,18 @@ If all the icestick leds are turn on... Congrats! You have uploaded your first b
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-9.png)
 
+### More tests
+[**2016-Feb-28**]: **Cristóbal Bueno** tested it on Windows 10-64 bits. Thanks!
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-1.jpg)
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-2.jpg)
+
 # Authors
 * Jesús Arroyo
 * Juan González (Obijuan)  
 
 # Credits
-* **Cristóbal Bueno**: Thanks for all the bug reported!
+* **Cristóbal Bueno**: Bug reported. Testing. Thanks!
 
 # License
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
