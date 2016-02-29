@@ -62,7 +62,7 @@ Unpacking  [####################################]  100%
 
 # Testing in windows
 
-**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into apio, the installation and tests will be done in a different manner
+**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/bqlabs/apio), the installation and tests will be done in a different manner
 
 But in the meanwhile, the instructions for testing the different packages are the following:
 
