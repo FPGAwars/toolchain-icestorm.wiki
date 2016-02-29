@@ -27,8 +27,8 @@ When it is finished, the **toolchain-icestorm-<platform>-<version>.tar.gz** file
 These are the different platforms:
 * linux_i686
 * linux_x86_64
-* windows_(x86, amd64)
-* darwin_x86_64
+* windows (x86, amd64)
+* darwin (x86_64)
 
 # Upload a new release with travis
 
