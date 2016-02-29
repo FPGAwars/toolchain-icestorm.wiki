@@ -148,7 +148,12 @@ $ sudo kextunload -b com.apple.driver.AppleUSBFTDI
 ```
 * **Plug the icestick board**
 * **Open the toolchain-icestorm folder from the desktop**
-* Move into the bin folder and drag the iceprog file to the terminal
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-3.png)
+
+* **Move into the bin folder and drag the iceprog file to the terminal**
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-4.png)
+
+
 * Move into the examples/icestick folder and drag the t1.bin file into the terminal
 * Press Enter in the terminal. The bitstream will be upload into the FPGA
 * Repeat with the t2.bin and t3.bin examples
