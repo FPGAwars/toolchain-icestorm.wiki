@@ -136,20 +136,18 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-2.png)
 
-
-* Make sure you have [brew](http://brew.sh/) installed
-* Execute the following command for installing the libftdi library:
+* **Make sure you have** [brew](http://brew.sh/) **installed**
+* **Open the command line interface** and Execute the following command for installing the **libftdi library**:
 ```
 $ brew install libftdi0
 ```
-
-* Unplug the icestick board and unload any ftdi driver:
+* **Unplug the icestick board** and unload any ftdi driver:
 ```
 $ sudo kextunload -b com.FTDI.driver.FTDIUSBSerialDriver
 $ sudo kextunload -b com.apple.driver.AppleUSBFTDI
 ```
-* Plug the icestick board
-* Open a terminal command line interface and the toolchain-icestorm folder from the desktop
+* **Plug the icestick board**
+* **Open the toolchain-icestorm folder from the desktop**
 * Move into the bin folder and drag the iceprog file to the terminal
 * Move into the examples/icestick folder and drag the t1.bin file into the terminal
 * Press Enter in the terminal. The bitstream will be upload into the FPGA
