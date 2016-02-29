@@ -128,7 +128,7 @@ If all the icestick leds are turn on... Congrats! You have uploaded your first b
 But in the meanwhile, the instructions for testing the different packages are the following:
 
 ## Testing iceprog
-* **Download** the [](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-darwin-7.tar.gz) package with  **iceprog for MAC**
+* **Download** the [toolchain-icestorm-iceprog-darwin-7.tar.gz](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-darwin-7.tar.gz) package with  **iceprog for MAC**
 
 * Uncompress the package and drag the folder toolchain-icestorm to your desktop
 * Make sure you have [brew](http://brew.sh/) installed
