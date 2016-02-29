@@ -117,7 +117,33 @@ If all the icestick leds are turn on... Congrats! You have uploaded your first b
 
 # Testing in MAC
 
+**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/bqlabs/apio), the installation and tests will be done in a different manner
+
+But in the meanwhile, the instructions for testing the different packages are the following:
+
 ## Testing iceprog
+* **Download** the [](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-darwin-7.tar.gz) package with  **iceprog for MAC**
+
+* Uncompress the package and drag the folder toolchain-icestorm to your desktop
+* Make sure you have [brew](http://brew.sh/) installed
+* Execute the following command for installing the libftdi library:
+```
+$ brew install libftdi0
+```
+
+* Unplug the icestick board and unload any ftdi driver:
+```
+$ sudo kextunload -b com.FTDI.driver.FTDIUSBSerialDriver
+$ sudo kextunload -b com.apple.driver.AppleUSBFTDI
+```
+* Plug the icestick board
+* Open a terminal command line interface and the toolchain-icestorm folder from the desktop
+* Move into the bin folder and drag the iceprog file to the terminal
+* Move into the examples/icestick folder and drag the t1.bin file into the terminal
+* Press Enter in the terminal. The bitstream will be upload into the FPGA
+* Repeat with the t2.bin and t3.bin examples
+
+Congrats! You've uploaded your first bitstream into the FPGA using opensource tools! :-)
 
 
 # Authors
