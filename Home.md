@@ -159,10 +159,15 @@ $ sudo kextunload -b com.apple.driver.AppleUSBFTDI
 
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-5.png)
 
-* Press Enter in the terminal. The bitstream will be upload into the FPGA
-* Repeat with the t2.bin and t3.bin examples
+*** Press Enter in the terminal. The bitstream will be upload into the FPGA**
 
-Congrats! You've uploaded your first bitstream into the FPGA using opensource tools! :-)
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-6.png)
+
+* **Repeat with the t2.bin and t3.bin examples**
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-7.png)
+
+Congrats! You've uploaded **your first bitstream into the FPGA** using opensource tools! :-)
 
 
 # Authors
