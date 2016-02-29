@@ -181,3 +181,7 @@ Congrats! You've uploaded **your first bitstream into the FPGA** using opensourc
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
 
 Licensed under a GPL v2 and [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+# Links:
+
+* [Installling icestorm on a mac](http://philzucker.nfshost.com/wordpress/?p=109)
