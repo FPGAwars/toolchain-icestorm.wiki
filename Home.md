@@ -133,6 +133,10 @@ But in the meanwhile, the instructions for testing the different packages are th
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-1.png)
 
 * Uncompress the package and drag the folder toolchain-icestorm to your desktop
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-2.png)
+
+
 * Make sure you have [brew](http://brew.sh/) installed
 * Execute the following command for installing the libftdi library:
 ```
