@@ -130,6 +130,8 @@ But in the meanwhile, the instructions for testing the different packages are th
 ## Testing iceprog
 * **Download** the [toolchain-icestorm-iceprog-darwin-7.tar.gz](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-darwin-7.tar.gz) package with  **iceprog for MAC**
 
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-1.png)
+
 * Uncompress the package and drag the folder toolchain-icestorm to your desktop
 * Make sure you have [brew](http://brew.sh/) installed
 * Execute the following command for installing the libftdi library:
