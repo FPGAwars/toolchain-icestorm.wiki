@@ -22,7 +22,7 @@ $ bash build-toolchain.sh
 
 It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
 
-When it is finished, the **toolchain-icestorm-<platform>-<version>.tar.gz** file will be created.
+When it is finished, the **toolchain-icestorm-\<platform\>-\<version\>.tar.gz** file will be created.
 
 These are the different platforms:
 * linux_i686
