@@ -180,7 +180,9 @@ Congrats! You've uploaded **your first bitstream into the FPGA** using opensourc
 * Juan González (Obijuan)  
 
 # Credits
-* **Cristóbal Bueno**: Bug reported. Testing. Thanks!
+* **Cristóbal Bueno**: Bug reported and Testing on Windows 8 - 64 bits. Thanks!
+* **Carlos Díaz**: Testing on Windows 10. Thanks!
+* **Sebastian Gallardo**: Testing on Windows 32 bits. Thanks!
 
 # License
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
