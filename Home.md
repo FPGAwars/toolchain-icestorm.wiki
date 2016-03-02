@@ -121,6 +121,11 @@ If all the icestick leds are turn on... Congrats! You have uploaded your first b
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-1.jpg)
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-2.jpg)
 
+[**2016-March-1**]: **Carlos Díaz** tested it on Windows 10 - 64 bits. Thanks!
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Carlos-Diaz-iceprog-t1-win10-1.png)
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Carlos-Diaz-iceprog-t2-t3-win10-2.png)
+
 # Testing in MAC
 
 **These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/bqlabs/apio), the installation and tests will be done in a different manner
