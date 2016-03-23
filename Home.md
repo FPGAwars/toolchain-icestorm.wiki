@@ -181,6 +181,9 @@ $ sudo kextunload -b com.apple.driver.AppleUSBFTDI
 
 Congrats! You've uploaded **your first bitstream into the FPGA** using opensource tools! :-)
 
+# Testing in ubuntu phone
+
+TODO
 
 # Authors
 * Jesús Arroyo
