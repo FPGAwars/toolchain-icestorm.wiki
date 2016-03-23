@@ -14,21 +14,25 @@ $ git clone https://github.com/bqlabs/toolchain-icestorm.git
 $ cd toolchain-icestorm/
 ```
 
-* Execute the **build-toolchain.sh** script:
+* **Depending on the target platform, execute the corresponding build script**:
+
+|   Platform       |   Execute
+|------------------|------------
+| Windows 64 bits  |  $ bash build-windows_x86_64.sh
+| Windows 32 bits  |  $ bash build-windows_i386.sh
+| Linux 32 bits    |  $ bash build-linux_i686.sh
+| Ubuntu phone     |  $ bash build-ubuntu-phone_armhf.sh
+
+After some time, the package **toolchain-icestorm-ARCH-x.tar.gz** will be generated in the **package directory** (where ARCH is the target platform and x the version)
+
+## Cleaning
+
+Execute the same build script with the **target clean** for deleting all the packages and intermediate files generated.
+Example:
 
 ```
-$ bash build-toolchain.sh
+$ bash build-windows_x86_64.sh clean
 ```
-
-It will apt-get-install the packages needed, clone the github repositories, compile the tools statically and package them into a tarball
-
-When it is finished, the **toolchain-icestorm-\<platform\>-\<version\>.tar.gz** file will be created.
-
-These are the different platforms:
-* linux_i686
-* linux_x86_64
-* windows (x86, amd64)
-* darwin (x86_64)
 
 # Upload a new release with travis
 
