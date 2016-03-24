@@ -9,3 +9,6 @@
 * [Configurando el BQ Aquaris 4.5 Ubuntu phone para frikear](http://www.iearobotics.com/wiki/index.php?title=Videoblog#6_Configurando_el_BQ_Aquaris_E4.5_Ubuntu_Edition_para_frikear)
 
 * [Instalando las herramientas para Frikear con el BQ Aquaris 4.5 Ubuntu phone](http://www.iearobotics.com/wiki/index.php?title=Videoblog#7_Instalacion_y_configuraci.C3.B3n_de_herramientas_del_escritorio_para_frikear_con_el_BQ_Aquaris_E4.5_Ubuntu_Edition)
+
+* [Instalando Ubuntu desde 0 en tu BQ Aquaris 4.5 Ubuntu Edition](http://www.iearobotics.com/wiki/index.php?title=Videoblog#8_Instalando_ubuntu_desde_0_en_tu_BQ_Aquaris_E4.5_Ubuntu_Edition)
+
