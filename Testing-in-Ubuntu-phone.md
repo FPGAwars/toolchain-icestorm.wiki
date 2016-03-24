@@ -45,6 +45,8 @@ phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ icepack test.a
 
 * **Open the Terminal app**:
 
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-iceprog-1.png)
+
 * **Upload the t1.bin bitstream**:
 
 ```
