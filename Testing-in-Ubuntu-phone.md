@@ -1,3 +1,5 @@
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-icezum-alhambra-1.jpg)
+
 # Testing and installing the icestorm toolchain
 
 * Enter into the phone with phablet-shell:
