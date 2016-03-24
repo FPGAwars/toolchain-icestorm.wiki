@@ -41,6 +41,8 @@ phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ icepack test.a
 
 * **Connect the FPGA board to the ubuntu phone by means of an OTG cable**
 
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-icezum-alhambra-1.jpg)
+
 * **Open the Terminal app**:
 
 * **Upload the t1.bin bitstream**:
