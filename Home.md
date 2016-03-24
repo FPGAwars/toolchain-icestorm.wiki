@@ -137,6 +137,11 @@ If all the icestick leds are turn on... Congrats! You have uploaded your first b
 
 ![](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg)
 
+[**2016-March-22**]: **Sebastián Gallardo** tested it on Windows 7 - 32 bits. Thanks!
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-Sebastian-Gallardo-1.png)
+
+
 # Testing in MAC
 
 **These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/bqlabs/apio), the installation and tests will be done in a different manner
