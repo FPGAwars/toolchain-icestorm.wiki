@@ -45,12 +45,25 @@ phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ icepack test.a
 
 * **Open the Terminal app**:
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-iceprog-1.png)
+and cd into the examples/icestick/t1 folder
+
+```
+phablet@ubuntu-phablet:~$ cd examples/icestick/t1
+```
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-terminal-1.png)
 
 * **Upload the t1.bin bitstream**:
 
+Type this command:
+
 ```
+phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ iceprog t1.bin
 ```
+
+and the bitstream will be uploaded into the FPGA board:
+
+![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-iceprog-1.png)
 
 # Video
 TODO
