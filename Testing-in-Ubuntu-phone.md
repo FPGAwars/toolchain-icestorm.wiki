@@ -1,4 +1,4 @@
-# Testing in Ubuntu phone
+# Testing and installing the icestorm toolchain
 
 * Enter into the phone with phablet-shell:
 
