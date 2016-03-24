@@ -24,8 +24,10 @@ phablet@ubuntu-phablet:~$ tar vzxf toolchain-icestorm-armhf-7.tar.gz
 phablet@ubuntu-phablet:~$ cd toolchain-icestorm
 [...]
 phablet@ubuntu-phablet:~/toolchain-icestorm$ sudo cp bin/* /usr/bin
-
+[...]
+phablet@ubuntu-phablet:~/toolchain-icestorm$ sudo cp -r share/* /usr/share/
 ```
+
 ## Links
 
 * [Trasteando con el BQ Aquaris 4.5 Ubuntu Phone](http://www.iearobotics.com/wiki/index.php?title=Videoblog#5_Trasteando_con_el_BQ_Aquaris_E4.5_Ubuntu_Edition)
