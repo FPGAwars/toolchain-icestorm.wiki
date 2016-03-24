@@ -12,6 +12,12 @@ $ phablet-shell
 phablet@ubuntu-phablet:~$ wget https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz
 ```
 
+* Extract the files:
+
+```
+phablet@ubuntu-phablet:~$ tar vzxf toolchain-icestorm-armhf-7.tar.gz
+```
+
 ## Links
 
 * [Trasteando con el BQ Aquaris 4.5 Ubuntu Phone](http://www.iearobotics.com/wiki/index.php?title=Videoblog#5_Trasteando_con_el_BQ_Aquaris_E4.5_Ubuntu_Edition)
