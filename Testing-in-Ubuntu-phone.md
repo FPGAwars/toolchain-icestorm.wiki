@@ -28,6 +28,13 @@ phablet@ubuntu-phablet:~/toolchain-icestorm$ sudo cp bin/* /usr/bin
 phablet@ubuntu-phablet:~/toolchain-icestorm$ sudo cp -r share/* /usr/share/
 ```
 
+* Test the t1 example:
+
+```
+phablet@ubuntu-phablet:~/toolchain-icestorm$ cd examples/icestick/t1
+
+```
+
 ## Links
 
 * [Trasteando con el BQ Aquaris 4.5 Ubuntu Phone](http://www.iearobotics.com/wiki/index.php?title=Videoblog#5_Trasteando_con_el_BQ_Aquaris_E4.5_Ubuntu_Edition)
