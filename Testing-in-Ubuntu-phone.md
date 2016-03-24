@@ -75,6 +75,10 @@ Instead of typing all the commands for generating the bitstream, a shell script 
 
 ## Links
 
+* [Gitbook: BQ Aquaris E 4.5 Ubuntu phone](https://www.gitbook.com/book/gurucubano/bq-aquaris-e-4-5-ubuntu-phone/details). A book for UNIX/FreeBSD/Linux minded people about a mobile phone — gurucubano
+
+* [Gitbook: The user interface of Ubuntu Phone ](https://www.gitbook.com/book/mimecar/ubuntu-phone-ui/details)
+
 * [Trasteando con el BQ Aquaris 4.5 Ubuntu Phone](http://www.iearobotics.com/wiki/index.php?title=Videoblog#5_Trasteando_con_el_BQ_Aquaris_E4.5_Ubuntu_Edition)
 
 * [Configurando el BQ Aquaris 4.5 Ubuntu phone para frikear](http://www.iearobotics.com/wiki/index.php?title=Videoblog#6_Configurando_el_BQ_Aquaris_E4.5_Ubuntu_Edition_para_frikear)
