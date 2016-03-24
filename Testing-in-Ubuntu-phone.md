@@ -66,7 +66,12 @@ and the bitstream will be uploaded into the FPGA board:
 ![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-iceprog-1.png)
 
 # Video
-TODO
+
+The whole process of **generating a bitstream** and **uploading into the IceZUM Alhambra FPGA board** can be seen on this youtube video:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/gyDDh6DRrR0/0.jpg)](https://www.youtube.com/watch?v=gyDDh6DRrR0&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij&index=8)
+
+Instead of typing all the commands for generating the bitstream, a shell script is used
 
 ## Links
 
