@@ -6,19 +6,19 @@
 $ phablet-shell
 ```
 
-* Download the package [toolchain-icestorm-armhf-7.tar.gz](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz) with the icestorm tools compiled for the ubuntu phone
+* **Download the package** [toolchain-icestorm-armhf-7.tar.gz](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz) with the icestorm tools compiled for the ubuntu phone
 
 ```
 phablet@ubuntu-phablet:~$ wget https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz
 ```
 
-* Extract the files:
+* **Extract the files**:
 
 ```
 phablet@ubuntu-phablet:~$ tar vzxf toolchain-icestorm-armhf-7.tar.gz
 ```
 
-* Install the files in the system:
+* **Install the files in the Ubuntu phone system**:
 
 ```
 phablet@ubuntu-phablet:~$ cd toolchain-icestorm
@@ -28,12 +28,26 @@ phablet@ubuntu-phablet:~/toolchain-icestorm$ sudo cp bin/* /usr/bin
 phablet@ubuntu-phablet:~/toolchain-icestorm$ sudo cp -r share/* /usr/share/
 ```
 
-* Test the t1 example:
+* **Generate the bitstream for the t1 example**:
 
 ```
 phablet@ubuntu-phablet:~/toolchain-icestorm$ cd examples/icestick/t1
+phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ yosys -p "synth_ice40 -blif test.blif" t1.v
+[...]
+phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ arachne-pnr -d 1k -p t1.pcf test.blif -o test.asc
+[...]
+phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ icepack test.asc t1.bin
+```
+
+* **Connect the FPGA board to the ubuntu phone by means of an OTG cable**
+
+* **Open the Terminal app**:
+
+* **Upload the t1.bin bitstream**:
 
 ```
+```
+
 
 ## Links
 
