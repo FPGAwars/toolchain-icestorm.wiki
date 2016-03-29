@@ -23,6 +23,7 @@ $ cd toolchain-icestorm/
 | Linux 32 bits    |  $ bash build-linux_i686.sh
 | BQ Aquaris 4.5 Ubuntu phone     |  $ bash build-linux_armv7l.sh
 | Raspberry pi II                 |  $ bash build-linux_armv7l.sh
+| BQ Aquaris M10 Ubuntu Tablet 	  |  $ bash-build-linux_aarch64.sh
 
 After some time, the package **toolchain-icestorm-ARCH-x.tar.gz** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
