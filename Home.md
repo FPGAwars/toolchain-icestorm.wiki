@@ -21,7 +21,8 @@ $ cd toolchain-icestorm/
 | Windows 64 bits  |  $ bash build-windows_x86_64.sh
 | Windows 32 bits  |  $ bash build-windows_i386.sh
 | Linux 32 bits    |  $ bash build-linux_i686.sh
-| Ubuntu phone     |  $ bash build-ubuntu-phone_armhf.sh
+| BQ Aquaris 4.5 Ubuntu phone     |  $ bash build-linux_armv7l.sh
+| Raspberry pi II                 |  $ bash build-linux_armv7l.sh
 
 After some time, the package **toolchain-icestorm-ARCH-x.tar.gz** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
