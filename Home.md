@@ -194,7 +194,7 @@ Congrats! You've uploaded **your first bitstream into the FPGA** using opensourc
 
 # Testing in ubuntu phone
 
-[The documentation has been moved to this page](https://github.com/bqlabs/toolchain-icestorm/wiki/Testing-in-Ubuntu-phone)
+[The documentation has been moved to this page](https://github.com/FPGAwars/toolchain-icestorm/wiki/Testing-in-Ubuntu-phone)
 
 # Authors
 * Jesús Arroyo
