@@ -8,10 +8,10 @@
 $ phablet-shell
 ```
 
-* **Download the package** [toolchain-icestorm-armhf-7.tar.gz](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz) with the icestorm tools compiled for the ubuntu phone
+* **Download the package** [toolchain-icestorm-armhf-7.tar.gz](https://github.com/FPGAwars/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz) with the icestorm tools compiled for the ubuntu phone
 
 ```
-phablet@ubuntu-phablet:~$ wget https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz
+phablet@ubuntu-phablet:~$ wget https://github.com/FPGAwars/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-armhf-7.tar.gz
 ```
 
 * **Extract the files**:
@@ -43,7 +43,7 @@ phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ icepack test.a
 
 * **Connect the FPGA board to the ubuntu phone by means of an OTG cable**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-icezum-alhambra-1.jpg)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/ubuntu-phone-icezum-alhambra-1.jpg)
 
 * **Open the Terminal app**:
 
@@ -53,7 +53,7 @@ and cd into the examples/icestick/t1 folder
 phablet@ubuntu-phablet:~$ cd examples/icestick/t1
 ```
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-terminal-1.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/ubuntu-phone-terminal-1.png)
 
 * **Upload the t1.bin bitstream**:
 
@@ -65,7 +65,7 @@ phablet@ubuntu-phablet:~/toolchain-icestorm/examples/icestick/t1$ iceprog t1.bin
 
 and the bitstream will be uploaded into the FPGA board:
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-iceprog-1.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/ubuntu-phone-iceprog-1.png)
 
 # Video
 
