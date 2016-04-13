@@ -1,4 +1,4 @@
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/ubuntu-phone-icezum-alhambra-1.jpg)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/ubuntu-phone-icezum-alhambra-1.jpg)
 
 # Testing and installing the icestorm toolchain
 
