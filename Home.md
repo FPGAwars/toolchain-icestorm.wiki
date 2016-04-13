@@ -1,7 +1,7 @@
 # Introduction
 
 Binaries from the **Icestorm** tools (*yosys*, *arachne* and *icetools*). They have been
-compiled statically and packaged for [Platformio](http://platformio.org/) and [Apio](https://github.com/bqlabs/apio)
+compiled statically and packaged for [Platformio](http://platformio.org/) and [Apio](https://github.com/FPGAwars/apio/wiki)
 
 # Building a new release
 
@@ -10,7 +10,7 @@ Follow this steps for building a **new release** of the **Icestorm tools**:
 * Clone the **Toolchain-icestorm** repo and enter into the directory:
 
 ```
-$ git clone https://github.com/bqlabs/toolchain-icestorm.git
+$ git clone https://github.com/FPGAwars/toolchain-icestorm.git
 $ cd toolchain-icestorm/
 ```
 
@@ -52,7 +52,7 @@ $ git push upstream 0.X
 
 # Installing the Icestorm package
 
-You can install the **latest icestorm package** using [Apio](https://github.com/bqlabs/apio). Follow these steps:
+You can install the **latest icestorm package** using [Apio](https://github.com/FPGAwars/apio/wiki). Follow these steps:
 
 * **Install apio**:
 ```
@@ -74,90 +74,90 @@ Unpacking  [####################################]  100%
 
 # Testing in windows
 
-**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/bqlabs/apio), the installation and tests will be done in a different manner
+**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/FPGAwars/apio/wiki), the installation and tests will be done in a different manner
 
 But in the meanwhile, the instructions for testing the different packages are the following:
 
 ## Testing iceprog
 
-* **Download** the [toolchain-icestorm-windows-7.zip](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-windows-7.zip) **package for windows**. It has been cross-compiled from Linux to windows. It is 32-bits version, so that it should work on both 32 and 64 windows versions
+* **Download** the [toolchain-icestorm-windows-7.zip](https://github.com/FPGAwars/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-windows-7.zip) **package for windows**. It has been cross-compiled from Linux to windows. It is 32-bits version, so that it should work on both 32 and 64 windows versions
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-1.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-1.png)
 
 * **Uncompress the toolchain-icestorm-windows-7.zip file**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-2.png)
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-3.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-2.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-3.png)
 
 * **Move the bin\iceprog.exe exectuable file to the Desktop**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-4.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-4.png)
 
 * **Move the examples\icestick\*.bin bitstreams files to the Desktop**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-5.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-5.png)
 
 * **Plug the icestick board into the computer usb**
 
-* **Make sure you have installed the correct drivers**. [Follow these instructions](https://github.com/bqlabs/libftdi-cross-builder/wiki#driver-installation)
+* **Make sure you have installed the correct drivers**. [Follow these instructions](https://github.com/FPGAwars/libftdi-cross-builder/wiki#driver-installation)
 
 * **Open the cmd command terminal interface**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-6.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-6.png)
 
 * **Drag the icprog into the terminal and insert an space**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-7.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-7.png)
 
 * **Drag the bitstream t1.bin to the terminal and press Enter**.  Iceprog should be execute with the t1.bin as an argument. The bitstream should be uploaded into the **icestick board**:
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-8.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-8.png)
 
 If all the icestick leds are turn on... Congrats! You have uploaded your first bitstream from Windows!
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/b2cc7742d42588dedf93d694b45380a0d53c5ad7/doc/iceprog-10.jpg)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-10.jpg)
 
 * **Download the other two examples: t2.bin and t3.bin**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-9.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-9.png)
 
 ### More tests
 [**2016-Feb-28**]: **Cristóbal Bueno** tested it on Windows 8.1 64 bits. Thanks!
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-1.jpg)
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-2.jpg)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-1.jpg)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/Cristobal-bueno-iceprog-2.jpg)
 
 [**2016-March-1**]: **Carlos Díaz** tested it on Windows 10 - 64 bits. Thanks!
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Carlos-Diaz-iceprog-t1-win10-1.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/Carlos-Diaz-iceprog-t1-win10-1.png)
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Carlos-Diaz-iceprog-t2-t3-win10-2.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/Carlos-Diaz-iceprog-t2-t3-win10-2.png)
 
 [**2016-March-05**]: **Eladio Delgado** tested it on Windows 7 - 64 bits on an Icezum Alhambra board. Thanks!
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/Iceprog-icezum-alhambra-test-Eladio-DelgadoIce.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/Iceprog-icezum-alhambra-test-Eladio-DelgadoIce.png)
 
-![](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg)
+![](https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg)
 
 [**2016-March-22**]: **Sebastián Gallardo** tested it on Windows 7 - 32 bits. Thanks!
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-Sebastian-Gallardo-1.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-Sebastian-Gallardo-1.png)
 
 
 # Testing in MAC
 
-**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/bqlabs/apio), the installation and tests will be done in a different manner
+**These instructions are temporal**. When the whole icestorm tools are cross-compiled and integrated into [Apio](https://github.com/FPGAwars/apio), the installation and tests will be done in a different manner
 
 But in the meanwhile, the instructions for testing the different packages are the following:
 
 ## Testing iceprog
-* **Download** the [toolchain-icestorm-iceprog-darwin-7.tar.gz](https://github.com/bqlabs/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-darwin-7.tar.gz) package with  **iceprog for MAC**
+* **Download** the [toolchain-icestorm-iceprog-darwin-7.tar.gz](https://github.com/FPGAwars/toolchain-icestorm/releases/download/0.7/toolchain-icestorm-iceprog-darwin-7.tar.gz) package with  **iceprog for MAC**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-1.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-1.png)
 
 * **Uncompress the package and drag the folder toolchain-icestorm to your desktop**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-2.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-2.png)
 
 * **Make sure you have** [brew](http://brew.sh/) **installed**
 * **Open the command line interface** and Execute the following command for installing the **libftdi library**:
@@ -172,23 +172,23 @@ $ sudo kextunload -b com.apple.driver.AppleUSBFTDI
 * **Plug the icestick board**
 * **Open the toolchain-icestorm folder from the desktop**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-3.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-3.png)
 
 * **Move into the bin folder and drag the iceprog file to the terminal**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-4.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-4.png)
 
 * **Move into the examples/icestick folder and drag the t1.bin file into the terminal**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-5.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-5.png)
 
 * **Press Enter in the terminal. The bitstream will be upload into the FPGA**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-6.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-6.png)
 
 * **Repeat with the t2.bin and t3.bin examples**
 
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/iceprog-mac-7.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-mac-7.png)
 
 Congrats! You've uploaded **your first bitstream into the FPGA** using opensource tools! :-)
 
@@ -206,7 +206,7 @@ Congrats! You've uploaded **your first bitstream into the FPGA** using opensourc
 * **Sebastian Gallardo**: Testing on Windows 32 bits. Thanks!
 
 # License
-![](https://github.com/bqlabs/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
+![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
 
 Licensed under a GPL v2 and [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
