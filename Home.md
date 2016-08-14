@@ -36,20 +36,6 @@ Example:
 $ bash build-windows_x86_64.sh clean
 ```
 
-# Upload a new release with travis
-
-Increment version number X in build script
-
-```
-$ git commit -a -m 'Version updated'
-$ git push upstream master
-```
-
-```
-$ git tag 0.X
-$ git push upstream 0.X
-```
-
 # Installing the Icestorm package
 
 You can install the **latest icestorm package** using [Apio](https://github.com/FPGAwars/apio/wiki). Follow these steps:
