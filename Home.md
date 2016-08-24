@@ -14,26 +14,32 @@ $ git clone https://github.com/FPGAwars/toolchain-icestorm.git
 $ cd toolchain-icestorm/
 ```
 
-* **Depending on the target platform, execute the corresponding build script**:
+* **Add in the ARCH attribute the selected architectures. This is located in the build.sh script**:
 
-|   Platform       |   Execute
+|   Platform       |   Arch
 |------------------|------------
-| Windows 64 bits  |  $ bash build-windows_x86_64.sh
-| Windows 32 bits  |  $ bash build-windows_i386.sh
-| Linux 32 bits    |  $ bash build-linux_i686.sh
-| BQ Aquaris 4.5 Ubuntu phone     |  $ bash build-linux_armv7l.sh
-| Raspberry pi II                 |  $ bash build-linux_armv7l.sh
-| BQ Aquaris M10 Ubuntu Tablet 	  |  $ bash-build-linux_aarch64.sh
+| Windows          |  windows
+| Linux 64 bits    |  linux_x86_64
+| Linux 32 bits    |  linux_i686
+| BQ Aquaris 4.5 Ubuntu phone     |  armv7l
+| Raspberry pi II                 |  armv7l
+| BQ Aquaris M10 Ubuntu Tablet 	  |  aarch64
+| Mac OS X                        |  darwin
 
-After some time, the package **toolchain-icestorm-ARCH-x.tar.gz** will be generated in the **package directory** (where ARCH is the target platform and x the version)
+* Execute the script.
+
+```
+$ ./build.sh clean
+```
+
+After some time, the packages **toolchain-icestorm-ARCH-x.tar.gz** will be generated in the **_packages directory** (where ARCH is the target platform and x the version)
 
 ## Cleaning
 
 Execute the same build script with the **target clean** for deleting all the packages and intermediate files generated.
-Example:
 
 ```
-$ bash build-windows_x86_64.sh clean
+$ ./build.sh clean
 ```
 
 # Installing the Icestorm package
@@ -47,15 +53,22 @@ $ pip install apio
 * **Install the icestorm tools with**:
 
 ```
-$ apio install
+$ apio install system scons icestorm
+Installing system package:
+Download tools-usb-ftdi-linux_x86_64-1.tar.bz2
+Downloading  [####################################]  100%             
+Unpacking  [####################################]  100%
+Package 'system' has been successfully installed!
 Install tool-scons
 Download scons-2.4.1.tar.gz
 Downloading  [####################################]  100%             
 Unpacking  [####################################]  100%
+Package 'scons' has been successfully installed!
 Install toolchain-icestorm
-Download toolchain-icestorm-x86_64-4.tar.gz
+Download toolchain-icestorm-x86_64-9.tar.gz
 Downloading  [####################################]  100%             
 Unpacking  [####################################]  100%
+Package 'icestorm' has been successfully installed!
 ```
 
 # Testing in windows
@@ -91,7 +104,7 @@ But in the meanwhile, the instructions for testing the different packages are th
 
 ![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-6.png)
 
-* **Drag the icprog into the terminal and insert an space**
+* **Drag the iceprog into the terminal and insert an space**
 
 ![](https://github.com/FPGAwars/toolchain-icestorm/raw/master/doc/iceprog-7.png)
 
