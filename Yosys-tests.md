@@ -2,7 +2,7 @@
 | Binary | Static | Optimization | Size
 |--------|--------|--------------|-----
 | Yosys  | No     | -Os          | 6 Mb
-| Yosys  | Yes*   | -Os*         | 8.3 Mb
+| Yosys  | Yes*   | -Os*         | 7.5 Mb
 | ABC    | No     | -O           | 14 Mb
 | ABC    | No     | -O2          | 14 Mb
 | ABC    | No     | -Os          | 9.3 Mb
